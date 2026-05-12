@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/style.css">
+    <title>Translator</title>
+</head>
+<body>
+        <div class="container">
+            <div class="map-container">
+                <div class="worldmap"></div>               
+                    <img src="./src/assets/parrot.png" class="img-parrot" alt="parrot">
+                    <div class="content-div">
+                        <h1 class="header">PollyGlot</h1>
+                        <p class="content">Perfect translation every time</p>  
+                    </div>                 
+            </div>
+            <div class="txt-container">
+                <h2>Text to translate 👇</h2>
+                <textarea placeholder="Text here" rows="4" id="txt-area" class="txt-area"></textarea>
+                <h2>Select Language 👇</h2>
+                <form class="radio-list">
+                    <label class="radio-img-label"><input type="radio" name="lang" id="french" value="french"> 
+                    French 
+                    -
+                    <img class="flags" src="./src/assets/france.png" alt="french flag">
+                    </label><br>
+                    <label class="radio-img-label"><input type="radio" name="lang" id="spanish" value="spanish"> 
+                    Spanish
+                    -
+                    <img class="flags" src="./src/assets/spain.png" alt="spanish flag">
+                    </label><br>
+                    <label class="radio-img-label"><input type="radio" name="lang" id="japanese" 
+                    value="japanese"> 
+                    Japanese
+                    -
+                    <img class="flags" src="./src/assets/japan.png" alt="japanese flag">
+                    </label><br>
+                </form>
+                <button type="button" id="translateBtn" class="translateBtn">Translate</button>
+            </div>
+        </div>
+        <script src="./src/index.js" type="module"></script>
+    </body>
+</html>
